@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 23a - Game kiểm tra tốc độ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-box">
+        <h1>GAME KIỂM TRA TỐC ĐỘ PHẢN XẠ</h1>
+
+        <div class="controls">
+            <label for="timeInput">Thời gian (giây):</label>
+            <input type="number" id="timeInput" value="30" min="5" max="300">
+            <button id="startBtn" type="button">Bắt đầu chơi</button>
+            <button id="bgBtn" type="button">Đổi màu nền</button>
+            <button id="playerBtn" type="button">Người chơi</button>
+        </div>
+
+        <div class="info-bar">
+            <div>Điểm số: <span id="score">0</span></div>
+            <div>Thời gian còn lại: <span id="timer">30</span>s</div>
+            <div id="playerInfo" class="player-info"></div>
+        </div>
+
+        <div id="arena">
+            <div id="target"></div>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

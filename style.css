@@ -1,0 +1,122 @@
+/* Đặt lại lề mặc định và kiểu tính kích thước hộp cho mọi thẻ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Căn giữa toàn bộ nội dung trò chơi trên màn hình */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+/* Khung bao ngoài giao diện trò chơi */
+.game-box {
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+/* Tiêu đề chính của trò chơi */
+h1 {
+    font-size: 22px;
+    margin-bottom: 14px;
+    color: #38bdf8;
+}
+
+/* Thanh chứa ô nhập thời gian và các nút bấm chức năng */
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+/* Ô nhập thời gian chạy ngược tùy chọn */
+#timeInput {
+    width: 65px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #64748b;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Định dạng chung cho các nút bấm */
+button {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Hiệu ứng đổi màu khi di chuột vào nút */
+button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+/* Làm mờ và vô hiệu hóa con trỏ khi nút bị khóa */
+button:disabled {
+    background-color: #475569;
+    cursor: not-allowed;
+}
+
+/* Thanh hiển thị điểm số, đồng hồ đếm ngược và mã sinh viên */
+.info-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* Nổi bật dòng hiển thị mã số sinh viên */
+.player-info {
+    color: #facc15;
+}
+
+/* Khu vực chơi kích thước 600px x 400px, làm gốc tọa độ cho mục tiêu */
+#arena {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    background-color: #172554;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Mục tiêu hình tròn nhỏ định vị tuyệt đối bên trong #arena */
+#target {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #ef4444;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+}
+
+/* Dòng thông báo trạng thái và tổng điểm khi kết thúc */
+#message {
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4ade80;
+    min-height: 22px;
+}
