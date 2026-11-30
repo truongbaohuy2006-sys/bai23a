@@ -1,5 +1,5 @@
 // Khai báo hằng số lưu mã sinh viên của bạn (thay bằng MSSV thật)
-const MA_SINH_VIEN = "231A010001";
+const MA_SINH_VIEN = "241A010396";
 
 // Lấy các phần tử HTML thông qua id để thao tác bằng JavaScript
 const timeInput = document.getElementById("timeInput");
